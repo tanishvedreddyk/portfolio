@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Tanishved Reddy Kadumuri | Developer · Athlete · Achiever</title>
+  <meta name="description" content="Tanishved Reddy Kadumuri — young full-stack web developer, Taekwondo Black Belt, Abacus graduate, semi-pro footballer and basketball player from India. Trained at WhiteHat Jr and Codingal." />
+  <meta name="keywords" content="tanishved reddy kadumuri, tanishvedreddy, tanishved reddy, kadumuri tanishved, tanishvedreddyk, tanishved kadumuri, tanishved developer, tanishved taekwondo, tanishved football, tanishved basketball, tanishved abacus, tanishved whitehatkjr, tanishved codingal, tanishved portfolio, tanishved reddy portfolio" />
+  <meta name="author" content="Tanishved Reddy Kadumuri" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+  <link rel="canonical" href="https://tanishved.netlify.app/" />
+
+  <meta property="og:type"        content="website" />
+  <meta property="og:url"         content="https://tanishved.netlify.app/" />
+  <meta property="og:title"       content="Tanishved Reddy Kadumuri | Developer · Athlete · Achiever" />
+  <meta property="og:description" content="Developer, Taekwondo Black Belt, Abacus Graduate, semi-pro footballer & basketball player. The portfolio of Tanishved Reddy Kadumuri." />
+  <meta property="og:image"       content="https://tanishved.netlify.app/images/og-preview.png" />
+  <meta property="og:locale"      content="en_IN" />
+
+  <meta name="twitter:card"        content="summary_large_image" />
+  <meta name="twitter:title"       content="Tanishved Reddy Kadumuri — Developer & Athlete" />
+  <meta name="twitter:description" content="Taekwondo Black Belt · Abacus Graduate · Web Developer · Semi-pro Athlete" />
+  <meta name="twitter:image"       content="https://tanishved.netlify.app/images/og-preview.png" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Tanishved Reddy Kadumuri",
+    "alternateName": ["Tanishved Reddy", "tanishvedreddy", "tanishvedreddyk", "Tanishved Kadumuri"],
+    "url": "https://tanishved.netlify.app",
+    "sameAs": [
+      "https://github.com/tanishvedreddyk",
+      "https://instagram.com/tanishvedreddyk"
+    ],
+    "jobTitle": "Web Developer",
+    "description": "Young full-stack web developer, Taekwondo Black Belt, Abacus graduate, and semi-professional footballer and basketball player.",
+    "knowsAbout": ["Web Development","Docker","Python","HTML","CSS","JavaScript","React","Taekwondo","Football","Basketball","Abacus"],
+    "hasCredential": [
+      { "@type": "EducationalOccupationalCredential", "name": "Taekwondo Black Belt" },
+      { "@type": "EducationalOccupationalCredential", "name": "Abacus Graduation" },
+      { "@type": "EducationalOccupationalCredential", "credentialCategory": "certificate", "recognizedBy": { "@type": "Organization", "name": "WhiteHat Jr" } },
+      { "@type": "EducationalOccupationalCredential", "credentialCategory": "certificate", "recognizedBy": { "@type": "Organization", "name": "Codingal" } }
+    ]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- LOADER -->
+  <div id="loader">
+    <div class="loader-inner">
+      <div class="loader-monogram">TRK</div>
+      <div class="loader-tagline">Initialising portfolio<span class="ldots"></span></div>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+      <div class="loader-icons">
+        <span title="Developer">⌨️</span>
+        <span title="Taekwondo">🥋</span>
+        <span title="Abacus">🧮</span>
+        <span title="Football">⚽</span>
+        <span title="Basketball">🏀</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- BACKGROUND -->
+  <div class="bg-wrap">
+    <div class="orb o1"></div>
+    <div class="orb o2"></div>
+    <div class="orb o3"></div>
+    <div class="orb o4"></div>
+    <canvas id="net-canvas"></canvas>
+    <div class="grid-overlay"></div>
+  </div>
+
+  <!-- CURSOR -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- NAVBAR -->
+  <nav id="nav">
+    <a class="nav-brand" href="#hero">TRK</a>
+    <ul class="nav-list">
+      <li><a href="#about"        class="nl">About</a></li>
+      <li><a href="#achievements" class="nl">Achievements</a></li>
+      <li><a href="#skills"       class="nl">Skills</a></li>
+      <li><a href="#projects"     class="nl">Projects</a></li>
+      <li><a href="#contact"      class="nl">Contact</a></li>
+    </ul>
+    <button class="burger" id="burger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="mob-menu" id="mobMenu">
+    <ul>
+      <li><a href="#about"        onclick="closeMob()">About</a></li>
+      <li><a href="#achievements" onclick="closeMob()">Achievements</a></li>
+      <li><a href="#skills"       onclick="closeMob()">Skills</a></li>
+      <li><a href="#projects"     onclick="closeMob()">Projects</a></li>
+      <li><a href="#contact"      onclick="closeMob()">Contact</a></li>
+    </ul>
+  </div>
+
+  <main>
+
+    <!-- HERO -->
+    <section id="hero">
+      <div class="hero-left">
+        <div class="hero-pill reveal">🇮🇳 Based in India · Open to Opportunities</div>
+        <h1 class="hero-h1 reveal">
+          <span class="line1">Tanishved</span>
+          <span class="line2">Reddy</span>
+          <span class="line3 grad">Kadumuri</span>
+        </h1>
+        <div class="hero-roles reveal">
+          <span class="role-badge">⌨️ Web Developer</span>
+          <span class="role-badge">🥋 Black Belt</span>
+          <span class="role-badge">⚽ Athlete</span>
+        </div>
+        <p class="hero-desc reveal">
+          I build for the web and compete on the field. A developer who codes with
+          precision and plays with passion — from Docker-powered AI assistants to the
+          football pitch and taekwondo dojo.
+        </p>
+        <div class="hero-btns reveal">
+          <a href="#projects"     class="btn-primary">See My Work</a>
+          <a href="#achievements" class="btn-ghost">My Achievements</a>
+        </div>
+        <div class="hero-stats reveal">
+          <div class="hs"><span class="hs-n" data-target="5">0</span><span class="hs-l">Certifications</span></div>
+          <div class="hs-divider"></div>
+          <div class="hs"><span class="hs-n" data-target="2">0</span><span class="hs-l">Sports (Semi‑Pro)</span></div>
+          <div class="hs-divider"></div>
+          <div class="hs"><span class="hs-n" data-target="1">0</span><span class="hs-l">Black Belt</span></div>
+        </div>
+      </div>
+
+      <div class="hero-right reveal">
+        <div class="avatar-wrap">
+          <div class="avatar-core"><span class="av-text">TRK</span></div>
+          <div class="orbit orbit-1"><div class="orbit-icon" title="Web Dev">⌨️</div></div>
+          <div class="orbit orbit-2"><div class="orbit-icon" title="Taekwondo">🥋</div></div>
+          <div class="orbit orbit-3"><div class="orbit-icon" title="Football">⚽</div></div>
+          <div class="orbit orbit-4"><div class="orbit-icon" title="Basketball">🏀</div></div>
+          <svg class="ring-svg" viewBox="0 0 340 340">
+            <circle cx="170" cy="170" r="160" fill="none" stroke="url(#rg)" stroke-width="1" stroke-dasharray="8 5"/>
+            <defs>
+              <linearGradient id="rg" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%"   stop-color="#00f5ff"/>
+                <stop offset="100%" stop-color="#b46fff"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-cue">
+        <span>Scroll</span>
+        <div class="scroll-bar"></div>
+      </a>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="sec">
+      <div class="sec-label reveal">/ About Me</div>
+      <h2 class="sec-title reveal">Who Is Tanishved?</h2>
+      <div class="about-layout">
+        <div class="about-bio glass reveal">
+          <p>Hey — I'm <strong>Tanishved Reddy Kadumuri</strong>, a young developer and multi-sport athlete from India. I started coding through structured courses at <strong>WhiteHat Jr</strong> and <strong>Codingal</strong>, building a strong foundation in web development from an early age.</p>
+          <p>Off-screen, I hold a <strong>Taekwondo Black Belt</strong>, have graduated from an <strong>Abacus programme</strong> (which sharpened my mental arithmetic and focus), and compete at <strong>semi-professional level</strong> in both football and basketball.</p>
+          <p>The discipline from martial arts, the teamwork from sport, and the logic from coding all feed into how I approach every project — with precision, resilience, and creative energy.</p>
+          <div class="about-tags">
+            <span>Problem Solver</span><span>Team Player</span><span>Fast Learner</span><span>Detail-Oriented</span>
+          </div>
+        </div>
+        <div class="about-cards">
+          <div class="mini-card glass reveal" style="--d:.1s">
+            <div class="mc-icon">🎯</div>
+            <div><strong>Driven by Discipline</strong><p>A Black Belt teaches you that mastery comes from consistent, deliberate practice — I bring the same mindset to every line of code.</p></div>
+          </div>
+          <div class="mini-card glass reveal" style="--d:.2s">
+            <div class="mc-icon">🧠</div>
+            <div><strong>Sharp Mental Agility</strong><p>Abacus training built lightning-fast mental calculation skills and boosted my concentration — invaluable when debugging complex logic.</p></div>
+          </div>
+          <div class="mini-card glass reveal" style="--d:.3s">
+            <div class="mc-icon">🤝</div>
+            <div><strong>Built for Teams</strong><p>Semi-pro football and basketball have given me natural instincts for communication, strategy, and performing under pressure.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACHIEVEMENTS -->
+    <section id="achievements" class="sec">
+      <div class="sec-label reveal">/ Achievements</div>
+      <h2 class="sec-title reveal">What I've Earned</h2>
+      <p class="sec-sub reveal">Across code, combat, sport, and academia.</p>
+      <div class="ach-grid">
+        <div class="ach-card glass reveal" style="--d:.0s; --accent:#ff4fd8">
+          <div class="ach-glow"></div>
+          <div class="ach-emoji">🥋</div>
+          <div class="ach-badge-label">Martial Arts</div>
+          <h3>Taekwondo<br/>Black Belt</h3>
+          <p>Achieved the highest junior grade in Taekwondo through years of training, discipline, and competition. The Black Belt represents mastery of technique, mental resilience, and respect.</p>
+          <div class="ach-tags"><span>Discipline</span><span>Technique</span><span>Resilience</span></div>
+        </div>
+        <div class="ach-card glass reveal" style="--d:.1s; --accent:#ffd166">
+          <div class="ach-glow"></div>
+          <div class="ach-emoji">🧮</div>
+          <div class="ach-badge-label">Academia</div>
+          <h3>Abacus<br/>Graduate</h3>
+          <p>Completed a full Abacus course, graduating with the ability to perform rapid mental arithmetic at high speed and accuracy. The training rewired my brain for pattern recognition and precision.</p>
+          <div class="ach-tags"><span>Mental Maths</span><span>Focus</span><span>Accuracy</span></div>
+        </div>
+        <div class="ach-card glass reveal" style="--d:.2s; --accent:#00f5ff">
+          <div class="ach-glow"></div>
+          <div class="ach-emoji">🖥️</div>
+          <div class="ach-badge-label">Coding</div>
+          <h3>WhiteHat Jr<br/>Certified</h3>
+          <p>Completed structured web development courses on WhiteHat Jr, learning the fundamentals of HTML, CSS, JavaScript, and project-based coding at a young age.</p>
+          <div class="ach-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+        </div>
+        <div class="ach-card glass reveal" style="--d:.3s; --accent:#b46fff">
+          <div class="ach-glow"></div>
+          <div class="ach-emoji">💻</div>
+          <div class="ach-badge-label">Coding</div>
+          <h3>Codingal<br/>Certified</h3>
+          <p>Advanced web coding training through Codingal's curriculum, building on fundamentals to create real web projects. Strengthened logical thinking and applied programming skills.</p>
+          <div class="ach-tags"><span>Web Dev</span><span>Projects</span><span>Logic</span></div>
+        </div>
+        <div class="ach-card glass reveal" style="--d:.4s; --accent:#4fffb0">
+          <div class="ach-glow"></div>
+          <div class="ach-emoji">⚽</div>
+          <div class="ach-badge-label">Sport</div>
+          <h3>Semi-Pro<br/>Footballer</h3>
+          <p>Competing at semi-professional level in football, demonstrating skill, physical fitness, and tactical intelligence — building instincts for teamwork, leadership, and pressure.</p>
+          <div class="ach-tags"><span>Teamwork</span><span>Strategy</span><span>Fitness</span></div>
+        </div>
+        <div class="ach-card glass reveal" style="--d:.5s; --accent:#ff8c42">
+          <div class="ach-glow"></div>
+          <div class="ach-emoji">🏀</div>
+          <div class="ach-badge-label">Sport</div>
+          <h3>Semi-Pro<br/>Basketball</h3>
+          <p>Semi-professional basketball player combining athleticism with court vision and split-second decision-making — training you to read situations fast and adapt.</p>
+          <div class="ach-tags"><span>Agility</span><span>Decision-making</span><span>Leadership</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="sec">
+      <div class="sec-label reveal">/ Tech Stack</div>
+      <h2 class="sec-title reveal">What I Code With</h2>
+      <div class="skills-grid">
+        <div class="sk-cat glass reveal" style="--d:.0s">
+          <div class="sk-head"><span class="sk-dot" style="--c:#00f5ff"></span>Frontend</div>
+          <div class="tag-row">
+            <span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">JavaScript</span><span class="tag">React</span><span class="tag">Responsive Design</span>
+          </div>
+        </div>
+        <div class="sk-cat glass reveal" style="--d:.1s">
+          <div class="sk-head"><span class="sk-dot" style="--c:#b46fff"></span>Backend & DevOps</div>
+          <div class="tag-row">
+            <span class="tag">Python</span><span class="tag">Docker</span><span class="tag">FastAPI</span><span class="tag">Shell / Bash</span><span class="tag">GitHub Actions</span>
+          </div>
+        </div>
+        <div class="sk-cat glass reveal" style="--d:.2s">
+          <div class="sk-head"><span class="sk-dot" style="--c:#ff4fd8"></span>Styling & Design</div>
+          <div class="tag-row">
+            <span class="tag">Tailwind CSS</span><span class="tag">CSS Animations</span><span class="tag">Glassmorphism</span><span class="tag">Figma</span>
+          </div>
+        </div>
+        <div class="sk-cat glass reveal" style="--d:.3s">
+          <div class="sk-head"><span class="sk-dot" style="--c:#ffd166"></span>Currently Exploring</div>
+          <div class="tag-row">
+            <span class="tag glow-tag">Next.js</span><span class="tag glow-tag">TypeScript</span><span class="tag glow-tag">Node.js</span><span class="tag glow-tag">Ollama / LLMs</span>
+          </div>
+        </div>
+      </div>
+      <div class="skill-bars reveal" style="--d:.2s">
+        <div class="sb-item">
+          <div class="sb-label"><span>HTML &amp; CSS</span><span class="sb-pct">90%</span></div>
+          <div class="sb-track"><div class="sb-fill" data-w="90" style="--c:var(--cyan)"></div></div>
+        </div>
+        <div class="sb-item">
+          <div class="sb-label"><span>JavaScript</span><span class="sb-pct">75%</span></div>
+          <div class="sb-track"><div class="sb-fill" data-w="75" style="--c:var(--violet)"></div></div>
+        </div>
+        <div class="sb-item">
+          <div class="sb-label"><span>Python &amp; Docker</span><span class="sb-pct">70%</span></div>
+          <div class="sb-track"><div class="sb-fill" data-w="70" style="--c:var(--pink)"></div></div>
+        </div>
+        <div class="sb-item">
+          <div class="sb-label"><span>UI / UX Design</span><span class="sb-pct">80%</span></div>
+          <div class="sb-track"><div class="sb-fill" data-w="80" style="--c:var(--gold)"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="sec">
+      <div class="sec-label reveal">/ Projects</div>
+      <h2 class="sec-title reveal">What I've Built</h2>
+      <p class="sec-sub reveal">Real projects, real code. All open source on GitHub.</p>
+      <div class="proj-grid">
+
+        <!-- OpenClaw — FEATURED -->
+        <div class="proj-card glass proj-featured reveal" style="--d:.0s">
+          <div class="proj-shine"></div>
+          <div class="proj-featured-badge">⭐ Featured Project</div>
+          <div class="proj-top">
+            <span class="proj-num">01</span>
+            <div class="proj-links">
+              <a href="https://github.com/tanishvedreddyk/openclaw" target="_blank" rel="noopener" class="plink" aria-label="GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.2 11.39.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.54-1.38-1.33-1.75-1.33-1.75-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49 1 .1-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.17 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 3-.4c1.02.01 2.04.14 3 .4 2.28-1.55 3.29-1.23 3.29-1.23.66 1.65.25 2.87.12 3.17.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.21.7.82.58C20.56 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+              <a href="https://github.com/tanishvedreddyk/openclaw" target="_blank" rel="noopener" class="plink" aria-label="Live">↗</a>
+            </div>
+          </div>
+          <div class="proj-icon-row">🐾</div>
+          <h3>OpenClaw</h3>
+          <p class="proj-tagline">Multi-LLM AI assistant — one Docker image, every platform.</p>
+          <p>A powerful, unrestricted AI assistant packaged as a single custom Docker image. Supports Ollama, OpenAI, Nvidia NIM and any OpenAI-compatible API. Runs bots on Discord, Slack, Telegram, WhatsApp and a built-in web UI simultaneously. Features live web search, Python code execution, shell commands, file I/O, and persistent per-user session history — all optimised for 2 GB RAM / 4 CPU.</p>
+          <div class="proj-feature-list">
+            <div class="pfl-item"><span class="pfl-dot" style="--c:#00f5ff"></span>Multi-platform: Discord · Slack · Telegram · WhatsApp · Web</div>
+            <div class="pfl-item"><span class="pfl-dot" style="--c:#b46fff"></span>Multi-LLM: Ollama · OpenAI · Nvidia NIM · Custom APIs</div>
+            <div class="pfl-item"><span class="pfl-dot" style="--c:#4fffb0"></span>Skills: web search · Python exec · shell · file ops</div>
+            <div class="pfl-item"><span class="pfl-dot" style="--c:#ffd166"></span>Built-in GitHub Actions CI/CD — auto-builds on push</div>
+          </div>
+          <div class="proj-tags">
+            <span>Python</span><span>Docker</span><span>FastAPI</span><span>WebSocket</span><span>GitHub Actions</span><span>Shell</span>
+          </div>
+          <a href="https://github.com/tanishvedreddyk/openclaw" target="_blank" rel="noopener" class="proj-cta">
+            View on GitHub ↗
+          </a>
+        </div>
+
+        <!-- Portfolio -->
+        <div class="proj-card glass reveal" style="--d:.15s">
+          <div class="proj-shine" style="--sh:#b46fff33"></div>
+          <div class="proj-top">
+            <span class="proj-num">02</span>
+            <div class="proj-links">
+              <a href="https://tanishved.netlify.app" target="_blank" rel="noopener" class="plink" aria-label="Live">↗</a>
+            </div>
+          </div>
+          <h3>Personal Portfolio</h3>
+          <p>This very site — hand-coded glassmorphic portfolio with particle network canvas, scroll reveals, 3D tilt cards, typed animation and zero UI libraries.</p>
+          <div class="proj-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Netlify</span></div>
+        </div>
+
+        <!-- Coming soon -->
+        <div class="proj-card glass reveal" style="--d:.3s">
+          <div class="proj-shine" style="--sh:#ff4fd833"></div>
+          <div class="proj-top">
+            <span class="proj-num">03</span>
+            <div class="proj-links">
+              <a href="https://github.com/tanishvedreddyk" target="_blank" rel="noopener" class="plink" aria-label="GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.2 11.39.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.54-1.38-1.33-1.75-1.33-1.75-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49 1 .1-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.17 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 3-.4c1.02.01 2.04.14 3 .4 2.28-1.55 3.29-1.23 3.29-1.23.66 1.65.25 2.87.12 3.17.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.21.7.82.58C20.56 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3>More Coming Soon</h3>
+          <p>Always building, always experimenting. Follow on GitHub to catch the next project as soon as it drops.</p>
+          <div class="proj-tags"><span>In Progress</span><span>Stay Tuned</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="sec">
+      <div class="sec-label reveal">/ Contact</div>
+      <h2 class="sec-title reveal">Let's Connect</h2>
+      <p class="sec-sub reveal">For collaborations, opportunities, or just to say hi.</p>
+
+      <div class="contact-layout">
+
+        <div class="contact-form-card glass reveal">
+          <!-- SUCCESS STATE -->
+          <div class="form-success" id="formSuccess">
+            <div class="fs-icon">✅</div>
+            <h3>Message sent!</h3>
+            <p>Thanks for reaching out — I'll get back to you soon.</p>
+            <button class="btn-ghost" onclick="resetForm()">Send another</button>
+          </div>
+
+          <!-- FORM -->
+          <form id="contactForm" novalidate>
+            <!-- Web3Forms: replace the value below with your actual key from web3forms.com -->
+            <input type="hidden" name="access_key" value="c41981b0-d45b-4131-9b0f-00cb0538a082" id="w3f-key" />
+
+            <div class="form-row">
+              <div class="fg">
+                <label for="c-name">Name</label>
+                <input type="text" id="c-name" name="name" placeholder="Your name" required />
+              </div>
+              <div class="fg">
+                <label for="c-email">Email</label>
+                <input type="email" id="c-email" name="email" placeholder="your@email.com" required />
+              </div>
+            </div>
+            <div class="fg">
+              <label for="c-subject">What's this about?</label>
+              <input type="text" id="c-subject" name="subject" placeholder="Project / Collab / Just saying hi" />
+            </div>
+            <div class="fg">
+              <label for="c-msg">Message</label>
+              <textarea id="c-msg" name="message" rows="5" placeholder="Tell me more…" required></textarea>
+            </div>
+            <div class="form-error" id="formError"></div>
+            <button type="submit" class="btn-primary btn-w100" id="submitBtn">
+              <span class="btn-text">Send Message ✦</span>
+              <span class="btn-loading" style="display:none">Sending…</span>
+            </button>
+          </form>
+        </div>
+
+        <div class="contact-aside reveal" style="--d:.15s">
+          <div class="ca-block glass">
+            <div class="avail-dot-wrap">
+              <div class="avail-dot"></div>
+              <span>Available for opportunities</span>
+            </div>
+          </div>
+
+          <div class="ca-links glass">
+            <a href="mailto:tanishvedreddyk@outlook.com" class="ca-link">
+              <span class="ca-icon">✉️</span>
+              <div>
+                <div class="ca-link-label">Email</div>
+                <div class="ca-link-val">tanishvedreddyk@outlook.com</div>
+              </div>
+            </a>
+            <a href="https://github.com/tanishvedreddyk" target="_blank" rel="noopener" class="ca-link">
+              <span class="ca-icon">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.2 11.39.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.54-1.38-1.33-1.75-1.33-1.75-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49 1 .1-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.17 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 3-.4c1.02.01 2.04.14 3 .4 2.28-1.55 3.29-1.23 3.29-1.23.66 1.65.25 2.87.12 3.17.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.21.7.82.58C20.56 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              </span>
+              <div>
+                <div class="ca-link-label">GitHub</div>
+                <div class="ca-link-val">@tanishvedreddyk</div>
+              </div>
+            </a>
+            <a href="https://instagram.com/tanishvedreddyk" target="_blank" rel="noopener" class="ca-link">
+              <span class="ca-icon ca-insta">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+              </span>
+              <div>
+                <div class="ca-link-label">Instagram</div>
+                <div class="ca-link-val">@tanishvedreddyk</div>
+              </div>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="foot-inner">
+      <div class="foot-brand">
+        <span class="foot-logo">TRK</span>
+        <span class="foot-name">Tanishved Reddy Kadumuri</span>
+      </div>
+      <p class="foot-copy">© 2025 Tanishved Reddy Kadumuri. Crafted with code &amp; ❤️</p>
+      <div class="foot-links">
+        <a href="https://github.com/tanishvedreddyk"    target="_blank" rel="noopener">GitHub</a>
+        <a href="https://instagram.com/tanishvedreddyk" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
