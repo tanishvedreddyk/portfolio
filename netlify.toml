@@ -8,6 +8,13 @@
   to     = "/.netlify/functions/contact"
   status = 200
 
+# Netlify strips dot-directories (like .well-known) from deploys, so the
+# actual file lives at /well-known and is redirected back to the dotted path.
+[[redirects]]
+  from   = "/.well-known/*"
+  to     = "/well-known/:splat"
+  status = 200
+
 [[headers]]
   for = "/*"
   [headers.values]
